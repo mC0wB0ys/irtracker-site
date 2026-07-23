@@ -1,10 +1,12 @@
 import Link from "next/link";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const metadata = { title: "Support", description: "Get help with IR Tracker." };
 
 export default function Support() {
   return <>
-    <header className="site-header"><Link className="brand" href="/"><img src="/ir-tracker-icon.png" alt="" /><span>IR Tracker</span></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link></nav></header>
+    <header className="site-header"><Link className="brand" href="/"><img src={`${basePath}/ir-tracker-icon.png`} alt="" /><span>IR Tracker</span></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link></nav></header>
     <main className="legal">
       <p className="eyebrow">Support</p><h1>How can we help?</h1><p>For questions, bug reports, or privacy requests, email the IR Tracker developer. Please do not include live credentials, access tokens, or sensitive incident evidence in your message.</p>
       <div className="contact-card"><h2>Email support</h2><p><a href="mailto:scanlanapp@gmail.com?subject=IR%20Tracker%20Support">scanlanapp@gmail.com</a></p><p>Include your device model, operating-system version, IR Tracker version, and a short description of what happened.</p></div>

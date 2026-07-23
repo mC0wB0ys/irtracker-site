@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 const features = [
   ["Capture", "Incidents + Evidence", "Create a clear record while the investigation is still moving."],
   ["Timeline", "Events in Context", "Keep discoveries and event times together in a readable sequence."],
@@ -17,7 +19,7 @@ export default function Home() {
     <>
       <header className="site-header">
         <Link className="brand" href="/" aria-label="IR Tracker home">
-          <img src="/ir-tracker-icon.png" alt="" />
+          <img src={`${basePath}/ir-tracker-icon.png`} alt="" />
           <span>IR Tracker</span>
         </Link>
         <nav aria-label="Main navigation">

@@ -1,10 +1,12 @@
 import Link from "next/link";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const metadata = { title: "Privacy Policy", description: "How IR Tracker handles incident data and privacy." };
 
 export default function Privacy() {
   return <>
-    <header className="site-header"><Link className="brand" href="/"><img src="/ir-tracker-icon.png" alt="" /><span>IR Tracker</span></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link></nav></header>
+    <header className="site-header"><Link className="brand" href="/"><img src={`${basePath}/ir-tracker-icon.png`} alt="" /><span>IR Tracker</span></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link></nav></header>
     <main className="legal">
       <p className="eyebrow">Privacy Policy</p><h1>Your incident data stays under your control.</h1><p className="updated">Effective July 23, 2026</p>
       <p>IR Tracker is designed as a local-first application. The developer does not collect, transmit, sell, or use your incident data for advertising or analytics.</p>
