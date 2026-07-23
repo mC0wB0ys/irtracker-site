@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const publicOrigin = basePath
+  ? "https://mc0wb0ys.github.io/irtracker-site"
+  : "https://ir-tracker.mttmeyersusaf.chatgpt.site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://irtracker.app"),
+  metadataBase: new URL(publicOrigin),
   title: { default: "IR Tracker — Incident clarity when every minute matters", template: "%s — IR Tracker" },
   description: "A local-first incident response tracker for capturing evidence, building timelines, and creating handoff-ready reports.",
   icons: { icon: `${basePath}/ir-tracker-icon.png`, apple: `${basePath}/ir-tracker-icon.png` },
